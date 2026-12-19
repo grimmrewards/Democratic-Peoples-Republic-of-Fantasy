@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "observed_at": "2026-12-19T12:01:39.362Z",
+  "observed_at": "2026-12-19T17:02:22.053Z",
   "source_endpoint": "https://democratic-peoples-republic-of-fant.vercel.app/api/opportunities?scope=purdy_and_available&limit=500",
   "model": "dprf-opportunity-engine-v1.3",
   "players": {
@@ -2392,14 +2392,14 @@
       "roster_id": null,
       "roster_status": "available",
       "depth_chart_position": "TE",
-      "depth_chart_order": 4,
+      "depth_chart_order": 3,
       "injury_status": null,
-      "change_detection_key": "HOU:TE:4:healthy",
-      "estimated_role": "Depth-chart reserve",
-      "opportunity_score": 33,
+      "change_detection_key": "HOU:TE:3:healthy",
+      "estimated_role": "Developmental depth tight end",
+      "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 753,
-      "position_rank": 359
+      "overall_rank": 406,
+      "position_rank": 191
     },
     "7569": {
       "player_id": "7569",
@@ -4761,7 +4761,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Core Starter",
-      "overall_rank": 405,
+      "overall_rank": 404,
       "position_rank": 14
     },
     "11582": {
@@ -5067,8 +5067,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 401,
-      "position_rank": 190
+      "overall_rank": 400,
+      "position_rank": 189
     },
     "11851": {
       "player_id": "11851",
@@ -5135,8 +5135,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 746,
-      "position_rank": 356
+      "overall_rank": 747,
+      "position_rank": 357
     },
     "11959": {
       "player_id": "11959",
@@ -5356,8 +5356,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 747,
-      "position_rank": 357
+      "overall_rank": 748,
+      "position_rank": 358
     },
     "12374": {
       "player_id": "12374",
@@ -5713,7 +5713,7 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Core Starter",
-      "overall_rank": 748,
+      "overall_rank": 749,
       "position_rank": 119
     },
     "12538": {
@@ -5849,8 +5849,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 402,
-      "position_rank": 191
+      "overall_rank": 401,
+      "position_rank": 190
     },
     "12670": {
       "player_id": "12670",
@@ -5885,6 +5885,23 @@
       "actionable_label": "Core Starter",
       "overall_rank": 108,
       "position_rank": 73
+    },
+    "12700": {
+      "player_id": "12700",
+      "full_name": "Gavin Bartholomew",
+      "position": "TE",
+      "team": "MIN",
+      "roster_id": null,
+      "roster_status": "available",
+      "depth_chart_position": "TE",
+      "depth_chart_order": 5,
+      "injury_status": "IR",
+      "change_detection_key": "MIN:TE:5:IR",
+      "estimated_role": "Depth-chart reserve",
+      "opportunity_score": 8,
+      "actionable_label": "Upside Stash",
+      "overall_rank": 1604,
+      "position_rank": 438
     },
     "12705": {
       "player_id": "12705",
@@ -7636,23 +7653,6 @@
       "actionable_label": "Upside Stash",
       "overall_rank": 1982,
       "position_rank": 316
-    },
-    "13421": {
-      "player_id": "13421",
-      "full_name": "Eli Raridon",
-      "position": "TE",
-      "team": "NE",
-      "roster_id": null,
-      "roster_status": "available",
-      "depth_chart_position": "TE",
-      "depth_chart_order": 2,
-      "injury_status": null,
-      "change_detection_key": "NE:TE:2:healthy",
-      "estimated_role": "Direct tight-end replacement or rotational tight end",
-      "opportunity_score": 71,
-      "actionable_label": "Upside Stash",
-      "overall_rank": 77,
-      "position_rank": 24
     },
     "13423": {
       "player_id": "13423",
