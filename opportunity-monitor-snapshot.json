@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "observed_at": "2027-01-01T06:51:06.226Z",
+  "observed_at": "2027-01-01T19:50:39.573Z",
   "source_endpoint": "https://democratic-peoples-republic-of-fant.vercel.app/api/opportunities?scope=purdy_and_available&limit=500",
   "model": "dprf-opportunity-engine-v1.3",
   "players": {
@@ -18,7 +18,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2556,
+      "overall_rank": 2555,
       "position_rank": 323
     },
     "138": {
@@ -52,7 +52,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2557,
+      "overall_rank": 2556,
       "position_rank": 324
     },
     "812": {
@@ -70,7 +70,7 @@
       "opportunity_score": 13,
       "actionable_label": "Cut Candidate",
       "overall_rank": 2752,
-      "position_rank": 621
+      "position_rank": 622
     },
     "827": {
       "player_id": "827",
@@ -86,7 +86,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2558,
+      "overall_rank": 2557,
       "position_rank": 325
     },
     "829": {
@@ -103,7 +103,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2554,
+      "overall_rank": 2553,
       "position_rank": 321
     },
     "1339": {
@@ -120,8 +120,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2679,
-      "position_rank": 593
+      "overall_rank": 2680,
+      "position_rank": 594
     },
     "1479": {
       "player_id": "1479",
@@ -131,14 +131,14 @@
       "roster_id": 2,
       "roster_status": "active",
       "depth_chart_position": "RWR",
-      "depth_chart_order": 3,
+      "depth_chart_order": 2,
       "injury_status": null,
-      "change_detection_key": "SF:RWR:3:healthy",
-      "estimated_role": "Developmental depth receiver",
-      "opportunity_score": 48,
+      "change_detection_key": "SF:RWR:2:healthy",
+      "estimated_role": "Direct alignment replacement or rotational receiver",
+      "opportunity_score": 68,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2801,
-      "position_rank": 1227
+      "overall_rank": 2771,
+      "position_rank": 1218
     },
     "1592": {
       "player_id": "1592",
@@ -155,7 +155,7 @@
       "opportunity_score": 13,
       "actionable_label": "Cut Candidate",
       "overall_rank": 2734,
-      "position_rank": 603
+      "position_rank": 604
     },
     "1604": {
       "player_id": "1604",
@@ -171,8 +171,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2986,
-      "position_rank": 1320
+      "overall_rank": 2984,
+      "position_rank": 1319
     },
     "1642": {
       "player_id": "1642",
@@ -188,8 +188,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2392,
-      "position_rank": 553
+      "overall_rank": 2391,
+      "position_rank": 552
     },
     "1706": {
       "player_id": "1706",
@@ -205,7 +205,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2542,
+      "overall_rank": 2541,
       "position_rank": 573
     },
     "1737": {
@@ -222,7 +222,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2555,
+      "overall_rank": 2554,
       "position_rank": 322
     },
     "1979": {
@@ -239,7 +239,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1451,
+      "overall_rank": 1453,
       "position_rank": 255
     },
     "1984": {
@@ -273,8 +273,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2988,
-      "position_rank": 1322
+      "overall_rank": 2986,
+      "position_rank": 1321
     },
     "2118": {
       "player_id": "2118",
@@ -290,7 +290,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1897,
+      "overall_rank": 1896,
       "position_rank": 463
     },
     "2197": {
@@ -318,14 +318,14 @@
       "roster_id": 2,
       "roster_status": "active",
       "depth_chart_position": "LWR",
-      "depth_chart_order": 2,
+      "depth_chart_order": 3,
       "injury_status": "Questionable",
-      "change_detection_key": "SF:LWR:2:Questionable",
-      "estimated_role": "Direct alignment replacement or rotational receiver",
-      "opportunity_score": 68,
+      "change_detection_key": "SF:LWR:3:Questionable",
+      "estimated_role": "Developmental depth receiver",
+      "opportunity_score": 48,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2802,
-      "position_rank": 1228
+      "overall_rank": 3016,
+      "position_rank": 1350
     },
     "2307": {
       "player_id": "2307",
@@ -341,7 +341,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2399,
+      "overall_rank": 2397,
       "position_rank": 308
     },
     "2334": {
@@ -358,8 +358,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2990,
-      "position_rank": 1324
+      "overall_rank": 2988,
+      "position_rank": 1323
     },
     "2359": {
       "player_id": "2359",
@@ -409,7 +409,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2788,
+      "overall_rank": 2787,
       "position_rank": 638
     },
     "3155": {
@@ -429,22 +429,22 @@
       "overall_rank": 2772,
       "position_rank": 1219
     },
-    "3161": {
-      "player_id": "3161",
-      "full_name": "Carson Wentz",
-      "position": "QB",
-      "team": "MIN",
+    "3200": {
+      "player_id": "3200",
+      "full_name": "Sterling Shepard",
+      "position": "WR",
+      "team": "NYJ",
       "roster_id": null,
       "roster_status": "available",
       "depth_chart_position": null,
       "depth_chart_order": null,
       "injury_status": null,
-      "change_detection_key": "MIN:QB:NA:healthy",
+      "change_detection_key": "NYJ:WR:NA:healthy",
       "estimated_role": "Depth-chart reserve",
-      "opportunity_score": 13,
-      "actionable_label": "Waiver Watch",
-      "overall_rank": 2656,
-      "position_rank": 334
+      "opportunity_score": 10,
+      "actionable_label": "Cut Candidate",
+      "overall_rank": 2998,
+      "position_rank": 1333
     },
     "3202": {
       "player_id": "3202",
@@ -460,7 +460,7 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2559,
+      "overall_rank": 2558,
       "position_rank": 584
     },
     "3239": {
@@ -477,8 +477,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2260,
-      "position_rank": 535
+      "overall_rank": 2259,
+      "position_rank": 534
     },
     "3258": {
       "player_id": "3258",
@@ -494,7 +494,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2790,
+      "overall_rank": 2789,
       "position_rank": 640
     },
     "3269": {
@@ -511,8 +511,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2913,
-      "position_rank": 1247
+      "overall_rank": 2911,
+      "position_rank": 1246
     },
     "3309": {
       "player_id": "3309",
@@ -528,7 +528,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2421,
+      "overall_rank": 2419,
       "position_rank": 477
     },
     "3333": {
@@ -545,7 +545,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1578,
+      "overall_rank": 1579,
       "position_rank": 433
     },
     "3357": {
@@ -579,7 +579,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1573,
+      "overall_rank": 1574,
       "position_rank": 428
     },
     "3868": {
@@ -596,7 +596,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2607,
+      "overall_rank": 2606,
       "position_rank": 527
     },
     "3976": {
@@ -613,7 +613,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2190,
+      "overall_rank": 2189,
       "position_rank": 289
     },
     "4033": {
@@ -647,8 +647,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2791,
-      "position_rank": 575
+      "overall_rank": 2790,
+      "position_rank": 574
     },
     "4066": {
       "player_id": "4066",
@@ -664,8 +664,8 @@
       "estimated_role": "Starting tight end",
       "opportunity_score": 87,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2407,
-      "position_rank": 559
+      "overall_rank": 2405,
+      "position_rank": 558
     },
     "4177": {
       "player_id": "4177",
@@ -698,7 +698,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1736,
+      "overall_rank": 1735,
       "position_rank": 266
     },
     "4189": {
@@ -715,7 +715,7 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2560,
+      "overall_rank": 2559,
       "position_rank": 585
     },
     "4219": {
@@ -749,7 +749,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2304,
+      "overall_rank": 2303,
       "position_rank": 431
     },
     "4274": {
@@ -766,8 +766,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2924,
-      "position_rank": 1258
+      "overall_rank": 2922,
+      "position_rank": 1257
     },
     "4314": {
       "player_id": "4314",
@@ -783,7 +783,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2789,
+      "overall_rank": 2788,
       "position_rank": 639
     },
     "4349": {
@@ -800,7 +800,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2500,
+      "overall_rank": 2498,
       "position_rank": 510
     },
     "4351": {
@@ -851,7 +851,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1737,
+      "overall_rank": 1736,
       "position_rank": 267
     },
     "4490": {
@@ -868,8 +868,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 17,
       "actionable_label": "Upside Stash",
-      "overall_rank": 532,
-      "position_rank": 265
+      "overall_rank": 530,
+      "position_rank": 263
     },
     "4574": {
       "player_id": "4574",
@@ -885,7 +885,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2398,
+      "overall_rank": 2396,
       "position_rank": 307
     },
     "4602": {
@@ -897,13 +897,13 @@
       "roster_status": "available",
       "depth_chart_position": "TE",
       "depth_chart_order": 3,
-      "injury_status": "Questionable",
-      "change_detection_key": "PIT:TE:3:Questionable",
+      "injury_status": null,
+      "change_detection_key": "PIT:TE:3:healthy",
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
-      "actionable_label": "Cut Candidate",
-      "overall_rank": 2785,
-      "position_rank": 637
+      "actionable_label": "Waiver Watch",
+      "overall_rank": 2674,
+      "position_rank": 593
     },
     "4663": {
       "player_id": "4663",
@@ -937,7 +937,7 @@
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
       "overall_rank": 130,
-      "position_rank": 25
+      "position_rank": 26
     },
     "4922": {
       "player_id": "4922",
@@ -953,7 +953,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1492,
+      "overall_rank": 1493,
       "position_rank": 629
     },
     "4924": {
@@ -970,7 +970,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 70,
+      "overall_rank": 71,
       "position_rank": 53
     },
     "4926": {
@@ -987,7 +987,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 617,
+      "overall_rank": 614,
       "position_rank": 225
     },
     "4930": {
@@ -1005,7 +1005,7 @@
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
       "overall_rank": 135,
-      "position_rank": 30
+      "position_rank": 31
     },
     "4936": {
       "player_id": "4936",
@@ -1038,8 +1038,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 784,
-      "position_rank": 151
+      "overall_rank": 783,
+      "position_rank": 152
     },
     "4972": {
       "player_id": "4972",
@@ -1055,7 +1055,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 26,
       "actionable_label": "Roster Bubble",
-      "overall_rank": 2402,
+      "overall_rank": 2400,
       "position_rank": 309
     },
     "4981": {
@@ -1089,7 +1089,7 @@
       "estimated_role": "Starting quarterback",
       "opportunity_score": 87,
       "actionable_label": "Core Starter",
-      "overall_rank": 730,
+      "overall_rank": 727,
       "position_rank": 234
     },
     "4995": {
@@ -1106,8 +1106,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2344,
-      "position_rank": 544
+      "overall_rank": 2343,
+      "position_rank": 543
     },
     "5004": {
       "player_id": "5004",
@@ -1140,8 +1140,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2909,
-      "position_rank": 1243
+      "overall_rank": 2907,
+      "position_rank": 1242
     },
     "5127": {
       "player_id": "5127",
@@ -1157,7 +1157,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1458,
+      "overall_rank": 1459,
       "position_rank": 261
     },
     "5133": {
@@ -1174,8 +1174,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2524,
-      "position_rank": 566
+      "overall_rank": 2522,
+      "position_rank": 565
     },
     "5154": {
       "player_id": "5154",
@@ -1208,8 +1208,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 986,
-      "position_rank": 294
+      "overall_rank": 989,
+      "position_rank": 296
     },
     "5374": {
       "player_id": "5374",
@@ -1242,7 +1242,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1537,
+      "overall_rank": 1538,
       "position_rank": 674
     },
     "5744": {
@@ -1259,8 +1259,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 814,
-      "position_rank": 181
+      "overall_rank": 813,
+      "position_rank": 182
     },
     "5773": {
       "player_id": "5773",
@@ -1276,8 +1276,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2972,
-      "position_rank": 1306
+      "overall_rank": 2970,
+      "position_rank": 1305
     },
     "5854": {
       "player_id": "5854",
@@ -1293,7 +1293,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 26,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2354,
+      "overall_rank": 2353,
       "position_rank": 291
     },
     "5857": {
@@ -1310,7 +1310,7 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1901,
+      "overall_rank": 1900,
       "position_rank": 467
     },
     "5892": {
@@ -1339,13 +1339,13 @@
       "roster_status": "available",
       "depth_chart_position": "TE",
       "depth_chart_order": 2,
-      "injury_status": "Questionable",
-      "change_detection_key": "BUF:TE:2:Questionable",
+      "injury_status": "Out",
+      "change_detection_key": "BUF:TE:2:Out",
       "estimated_role": "Direct tight-end replacement or rotational tight end",
-      "opportunity_score": 71,
+      "opportunity_score": 46,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2343,
-      "position_rank": 543
+      "overall_rank": 2529,
+      "position_rank": 566
     },
     "5917": {
       "player_id": "5917",
@@ -1361,7 +1361,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2283,
+      "overall_rank": 2282,
       "position_rank": 1036
     },
     "5938": {
@@ -1378,7 +1378,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2281,
+      "overall_rank": 2280,
       "position_rank": 1034
     },
     "5957": {
@@ -1412,8 +1412,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2440,
-      "position_rank": 1083
+      "overall_rank": 2438,
+      "position_rank": 1082
     },
     "5985": {
       "player_id": "5985",
@@ -1463,8 +1463,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2243,
-      "position_rank": 528
+      "overall_rank": 2242,
+      "position_rank": 527
     },
     "6011": {
       "player_id": "6011",
@@ -1480,7 +1480,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 26,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2355,
+      "overall_rank": 2354,
       "position_rank": 292
     },
     "6016": {
@@ -1497,8 +1497,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 690,
-      "position_rank": 315
+      "overall_rank": 687,
+      "position_rank": 313
     },
     "6037": {
       "player_id": "6037",
@@ -1514,7 +1514,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1885,
+      "overall_rank": 1884,
       "position_rank": 270
     },
     "6039": {
@@ -1548,7 +1548,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1456,
+      "overall_rank": 1457,
       "position_rank": 259
     },
     "6136": {
@@ -1565,7 +1565,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1457,
+      "overall_rank": 1458,
       "position_rank": 260
     },
     "6147": {
@@ -1599,8 +1599,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2569,
-      "position_rank": 1136
+      "overall_rank": 2568,
+      "position_rank": 1135
     },
     "6154": {
       "player_id": "6154",
@@ -1650,8 +1650,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1666,
-      "position_rank": 229
+      "overall_rank": 1667,
+      "position_rank": 230
     },
     "6185": {
       "player_id": "6185",
@@ -1667,7 +1667,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1735,
+      "overall_rank": 1734,
       "position_rank": 265
     },
     "6271": {
@@ -1701,8 +1701,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2591,
-      "position_rank": 1158
+      "overall_rank": 2590,
+      "position_rank": 1157
     },
     "6323": {
       "player_id": "6323",
@@ -1752,8 +1752,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2531,
-      "position_rank": 1124
+      "overall_rank": 2530,
+      "position_rank": 1123
     },
     "6465": {
       "player_id": "6465",
@@ -1769,8 +1769,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1025,
-      "position_rank": 333
+      "overall_rank": 1028,
+      "position_rank": 335
     },
     "6529": {
       "player_id": "6529",
@@ -1786,7 +1786,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2536,
+      "overall_rank": 2535,
       "position_rank": 568
     },
     "6540": {
@@ -1803,8 +1803,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1370,
-      "position_rank": 519
+      "overall_rank": 1372,
+      "position_rank": 520
     },
     "6659": {
       "player_id": "6659",
@@ -1820,8 +1820,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2792,
-      "position_rank": 576
+      "overall_rank": 2791,
+      "position_rank": 575
     },
     "6798": {
       "player_id": "6798",
@@ -1837,7 +1837,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2189,
+      "overall_rank": 2188,
       "position_rank": 983
     },
     "6828": {
@@ -1854,7 +1854,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2422,
+      "overall_rank": 2420,
       "position_rank": 478
     },
     "6847": {
@@ -1865,14 +1865,14 @@
       "roster_id": null,
       "roster_status": "available",
       "depth_chart_position": "SWR",
-      "depth_chart_order": 5,
+      "depth_chart_order": 4,
       "injury_status": null,
-      "change_detection_key": "BAL:SWR:5:healthy",
+      "change_detection_key": "BAL:SWR:4:healthy",
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2597,
-      "position_rank": 1164
+      "overall_rank": 2596,
+      "position_rank": 1163
     },
     "6850": {
       "player_id": "6850",
@@ -1888,7 +1888,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1900,
+      "overall_rank": 1899,
       "position_rank": 466
     },
     "6853": {
@@ -1905,8 +1905,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2601,
-      "position_rank": 1168
+      "overall_rank": 2600,
+      "position_rank": 1167
     },
     "6865": {
       "player_id": "6865",
@@ -1923,7 +1923,7 @@
       "opportunity_score": 87,
       "actionable_label": "Championship Piece",
       "overall_rank": 431,
-      "position_rank": 193
+      "position_rank": 191
     },
     "6866": {
       "player_id": "6866",
@@ -1940,7 +1940,7 @@
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
       "overall_rank": 855,
-      "position_rank": 222
+      "position_rank": 224
     },
     "6869": {
       "player_id": "6869",
@@ -1956,7 +1956,7 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1582,
+      "overall_rank": 1583,
       "position_rank": 434
     },
     "6918": {
@@ -1973,7 +1973,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2425,
+      "overall_rank": 2423,
       "position_rank": 481
     },
     "6920": {
@@ -1990,7 +1990,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2209,
+      "overall_rank": 2208,
       "position_rank": 1001
     },
     "6927": {
@@ -2007,7 +2007,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2346,
+      "overall_rank": 2345,
       "position_rank": 1048
     },
     "6931": {
@@ -2075,8 +2075,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 933,
-      "position_rank": 65
+      "overall_rank": 934,
+      "position_rank": 66
     },
     "7039": {
       "player_id": "7039",
@@ -2092,7 +2092,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2345,
+      "overall_rank": 2344,
       "position_rank": 1047
     },
     "7048": {
@@ -2109,8 +2109,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1182,
-      "position_rank": 94
+      "overall_rank": 1185,
+      "position_rank": 95
     },
     "7049": {
       "player_id": "7049",
@@ -2126,8 +2126,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2464,
-      "position_rank": 1099
+      "overall_rank": 2462,
+      "position_rank": 1098
     },
     "7050": {
       "player_id": "7050",
@@ -2158,10 +2158,10 @@
       "injury_status": null,
       "change_detection_key": "TEN:RWR:5:healthy",
       "estimated_role": "Depth-chart reserve",
-      "opportunity_score": 30,
+      "opportunity_score": 50,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2598,
-      "position_rank": 1165
+      "overall_rank": 2597,
+      "position_rank": 1164
     },
     "7075": {
       "player_id": "7075",
@@ -2177,7 +2177,7 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1903,
+      "overall_rank": 1902,
       "position_rank": 468
     },
     "7083": {
@@ -2211,8 +2211,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1178,
-      "position_rank": 90
+      "overall_rank": 1181,
+      "position_rank": 91
     },
     "7103": {
       "player_id": "7103",
@@ -2228,8 +2228,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1241,
-      "position_rank": 153
+      "overall_rank": 1244,
+      "position_rank": 154
     },
     "7149": {
       "player_id": "7149",
@@ -2245,8 +2245,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 364,
-      "position_rank": 163
+      "overall_rank": 363,
+      "position_rank": 160
     },
     "7204": {
       "player_id": "7204",
@@ -2279,7 +2279,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 56,
+      "overall_rank": 57,
       "position_rank": 39
     },
     "7496": {
@@ -2296,8 +2296,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2475,
-      "position_rank": 1110
+      "overall_rank": 2473,
+      "position_rank": 1109
     },
     "7521": {
       "player_id": "7521",
@@ -2313,8 +2313,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2455,
-      "position_rank": 1090
+      "overall_rank": 2453,
+      "position_rank": 1089
     },
     "7535": {
       "player_id": "7535",
@@ -2330,8 +2330,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 945,
-      "position_rank": 360
+      "overall_rank": 946,
+      "position_rank": 358
     },
     "7536": {
       "player_id": "7536",
@@ -2347,7 +2347,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 978,
+      "overall_rank": 981,
       "position_rank": 366
     },
     "7538": {
@@ -2381,8 +2381,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1731,
-      "position_rank": 730
+      "overall_rank": 1730,
+      "position_rank": 729
     },
     "7568": {
       "player_id": "7568",
@@ -2398,8 +2398,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 751,
-      "position_rank": 358
+      "overall_rank": 748,
+      "position_rank": 356
     },
     "7569": {
       "player_id": "7569",
@@ -2415,7 +2415,7 @@
       "estimated_role": "Starting receiver in listed alignment",
       "opportunity_score": 84,
       "actionable_label": "Core Starter",
-      "overall_rank": 776,
+      "overall_rank": 774,
       "position_rank": 146
     },
     "7583": {
@@ -2432,7 +2432,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 384,
+      "overall_rank": 383,
       "position_rank": 174
     },
     "7585": {
@@ -2483,8 +2483,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 11,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2796,
-      "position_rank": 580
+      "overall_rank": 2795,
+      "position_rank": 579
     },
     "7595": {
       "player_id": "7595",
@@ -2517,8 +2517,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1787,
-      "position_rank": 749
+      "overall_rank": 1786,
+      "position_rank": 748
     },
     "7602": {
       "player_id": "7602",
@@ -2534,8 +2534,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 949,
-      "position_rank": 361
+      "overall_rank": 950,
+      "position_rank": 359
     },
     "7605": {
       "player_id": "7605",
@@ -2568,7 +2568,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2320,
+      "overall_rank": 2319,
       "position_rank": 447
     },
     "7608": {
@@ -2585,7 +2585,7 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2441,
+      "overall_rank": 2439,
       "position_rank": 483
     },
     "7612": {
@@ -2602,7 +2602,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2364,
+      "overall_rank": 2363,
       "position_rank": 1061
     },
     "7618": {
@@ -2619,7 +2619,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1519,
+      "overall_rank": 1520,
       "position_rank": 656
     },
     "7716": {
@@ -2636,7 +2636,7 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1561,
+      "overall_rank": 1562,
       "position_rank": 420
     },
     "7720": {
@@ -2704,8 +2704,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 387,
-      "position_rank": 184
+      "overall_rank": 386,
+      "position_rank": 181
     },
     "7842": {
       "player_id": "7842",
@@ -2721,7 +2721,7 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 1054,
+      "overall_rank": 1057,
       "position_rank": 391
     },
     "7865": {
@@ -2755,8 +2755,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 556,
-      "position_rank": 271
+      "overall_rank": 554,
+      "position_rank": 269
     },
     "7943": {
       "player_id": "7943",
@@ -2772,7 +2772,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1628,
+      "overall_rank": 1629,
       "position_rank": 444
     },
     "7946": {
@@ -2789,7 +2789,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1619,
+      "overall_rank": 1620,
       "position_rank": 438
     },
     "8002": {
@@ -2806,7 +2806,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 192,
+      "overall_rank": 191,
       "position_rank": 125
     },
     "8013": {
@@ -2840,7 +2840,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2371,
+      "overall_rank": 2370,
       "position_rank": 1068
     },
     "8088": {
@@ -2857,8 +2857,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 657,
-      "position_rank": 292
+      "overall_rank": 654,
+      "position_rank": 290
     },
     "8110": {
       "player_id": "8110",
@@ -2891,8 +2891,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1376,
-      "position_rank": 525
+      "overall_rank": 1378,
+      "position_rank": 526
     },
     "8116": {
       "player_id": "8116",
@@ -2908,7 +2908,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2496,
+      "overall_rank": 2494,
       "position_rank": 506
     },
     "8117": {
@@ -2942,7 +2942,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2307,
+      "overall_rank": 2306,
       "position_rank": 434
     },
     "8127": {
@@ -2959,8 +2959,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 541,
-      "position_rank": 269
+      "overall_rank": 539,
+      "position_rank": 267
     },
     "8129": {
       "player_id": "8129",
@@ -2993,7 +2993,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2337,
+      "overall_rank": 2336,
       "position_rank": 464
     },
     "8145": {
@@ -3011,7 +3011,7 @@
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
       "overall_rank": 412,
-      "position_rank": 191
+      "position_rank": 189
     },
     "8147": {
       "player_id": "8147",
@@ -3027,8 +3027,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Core Starter",
-      "overall_rank": 1254,
-      "position_rank": 453
+      "overall_rank": 1257,
+      "position_rank": 455
     },
     "8160": {
       "player_id": "8160",
@@ -3095,8 +3095,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 386,
-      "position_rank": 183
+      "overall_rank": 385,
+      "position_rank": 180
     },
     "8172": {
       "player_id": "8172",
@@ -3129,7 +3129,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1618,
+      "overall_rank": 1619,
       "position_rank": 437
     },
     "8181": {
@@ -3146,7 +3146,7 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2255,
+      "overall_rank": 2254,
       "position_rank": 406
     },
     "8194": {
@@ -3180,7 +3180,7 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2259,
+      "overall_rank": 2258,
       "position_rank": 409
     },
     "8200": {
@@ -3197,8 +3197,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1412,
-      "position_rank": 561
+      "overall_rank": 1414,
+      "position_rank": 562
     },
     "8204": {
       "player_id": "8204",
@@ -3231,7 +3231,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1902,
+      "overall_rank": 1901,
       "position_rank": 312
     },
     "8208": {
@@ -3265,7 +3265,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1620,
+      "overall_rank": 1621,
       "position_rank": 439
     },
     "8220": {
@@ -3316,8 +3316,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 262,
-      "position_rank": 104
+      "overall_rank": 261,
+      "position_rank": 103
     },
     "8230": {
       "player_id": "8230",
@@ -3367,7 +3367,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 1042,
+      "overall_rank": 1045,
       "position_rank": 379
     },
     "8250": {
@@ -3384,8 +3384,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2457,
-      "position_rank": 1092
+      "overall_rank": 2455,
+      "position_rank": 1091
     },
     "8253": {
       "player_id": "8253",
@@ -3401,8 +3401,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1818,
-      "position_rank": 780
+      "overall_rank": 1817,
+      "position_rank": 779
     },
     "8254": {
       "player_id": "8254",
@@ -3435,8 +3435,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2454,
-      "position_rank": 1089
+      "overall_rank": 2452,
+      "position_rank": 1088
     },
     "8423": {
       "player_id": "8423",
@@ -3469,7 +3469,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1622,
+      "overall_rank": 1623,
       "position_rank": 441
     },
     "8489": {
@@ -3486,8 +3486,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 557,
-      "position_rank": 272
+      "overall_rank": 555,
+      "position_rank": 270
     },
     "8500": {
       "player_id": "8500",
@@ -3503,8 +3503,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 496,
-      "position_rank": 240
+      "overall_rank": 497,
+      "position_rank": 239
     },
     "8523": {
       "player_id": "8523",
@@ -3520,7 +3520,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1625,
+      "overall_rank": 1626,
       "position_rank": 442
     },
     "8527": {
@@ -3571,7 +3571,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 981,
+      "overall_rank": 984,
       "position_rank": 367
     },
     "8800": {
@@ -3605,8 +3605,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2563,
-      "position_rank": 1130
+      "overall_rank": 2562,
+      "position_rank": 1129
     },
     "8917": {
       "player_id": "8917",
@@ -3639,7 +3639,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1638,
+      "overall_rank": 1639,
       "position_rank": 454
     },
     "9220": {
@@ -3656,7 +3656,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 36,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2191,
+      "overall_rank": 2190,
       "position_rank": 397
     },
     "9227": {
@@ -3673,8 +3673,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1261,
-      "position_rank": 170
+      "overall_rank": 1264,
+      "position_rank": 171
     },
     "9230": {
       "player_id": "9230",
@@ -3708,7 +3708,7 @@
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
       "overall_rank": 152,
-      "position_rank": 45
+      "position_rank": 46
     },
     "9483": {
       "player_id": "9483",
@@ -3724,8 +3724,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 724,
-      "position_rank": 349
+      "overall_rank": 721,
+      "position_rank": 347
     },
     "9487": {
       "player_id": "9487",
@@ -3741,8 +3741,8 @@
       "estimated_role": "Starting receiver in listed alignment",
       "opportunity_score": 84,
       "actionable_label": "Core Starter",
-      "overall_rank": 195,
-      "position_rank": 9
+      "overall_rank": 194,
+      "position_rank": 8
     },
     "9490": {
       "player_id": "9490",
@@ -3758,8 +3758,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1027,
-      "position_rank": 335
+      "overall_rank": 1030,
+      "position_rank": 337
     },
     "9497": {
       "player_id": "9497",
@@ -3775,7 +3775,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1616,
+      "overall_rank": 1617,
       "position_rank": 717
     },
     "9506": {
@@ -3792,7 +3792,7 @@
       "estimated_role": "Lead or primary committee running back",
       "opportunity_score": 90,
       "actionable_label": "Trade Candidate",
-      "overall_rank": 389,
+      "overall_rank": 388,
       "position_rank": 14
     },
     "9510": {
@@ -3809,8 +3809,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1562,
-      "position_rank": 189
+      "overall_rank": 1563,
+      "position_rank": 190
     },
     "9757": {
       "player_id": "9757",
@@ -3826,8 +3826,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1263,
-      "position_rank": 172
+      "overall_rank": 1266,
+      "position_rank": 173
     },
     "9998": {
       "player_id": "9998",
@@ -3860,7 +3860,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 302,
+      "overall_rank": 301,
       "position_rank": 165
     },
     "10210": {
@@ -3878,7 +3878,7 @@
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
       "overall_rank": 406,
-      "position_rank": 190
+      "position_rank": 188
     },
     "10215": {
       "player_id": "10215",
@@ -3894,7 +3894,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 292,
+      "overall_rank": 291,
       "position_rank": 155
     },
     "10217": {
@@ -3911,7 +3911,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 288,
+      "overall_rank": 287,
       "position_rank": 152
     },
     "10221": {
@@ -3928,8 +3928,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1433,
-      "position_rank": 582
+      "overall_rank": 1435,
+      "position_rank": 583
     },
     "10224": {
       "player_id": "10224",
@@ -3945,8 +3945,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 540,
-      "position_rank": 268
+      "overall_rank": 538,
+      "position_rank": 266
     },
     "10227": {
       "player_id": "10227",
@@ -3963,7 +3963,7 @@
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
       "overall_rank": 416,
-      "position_rank": 192
+      "position_rank": 190
     },
     "10231": {
       "player_id": "10231",
@@ -3979,8 +3979,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 263,
-      "position_rank": 105
+      "overall_rank": 262,
+      "position_rank": 104
     },
     "10234": {
       "player_id": "10234",
@@ -3996,8 +3996,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1786,
-      "position_rank": 748
+      "overall_rank": 1785,
+      "position_rank": 747
     },
     "10235": {
       "player_id": "10235",
@@ -4013,8 +4013,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1564,
-      "position_rank": 190
+      "overall_rank": 1565,
+      "position_rank": 191
     },
     "10444": {
       "player_id": "10444",
@@ -4030,8 +4030,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1785,
-      "position_rank": 747
+      "overall_rank": 1784,
+      "position_rank": 746
     },
     "10857": {
       "player_id": "10857",
@@ -4047,7 +4047,7 @@
       "estimated_role": "Direct quarterback replacement",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 306,
+      "overall_rank": 305,
       "position_rank": 168
     },
     "10866": {
@@ -4064,7 +4064,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 368,
+      "overall_rank": 367,
       "position_rank": 173
     },
     "10983": {
@@ -4115,8 +4115,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1863,
-      "position_rank": 825
+      "overall_rank": 1862,
+      "position_rank": 824
     },
     "11082": {
       "player_id": "11082",
@@ -4132,8 +4132,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 475,
-      "position_rank": 219
+      "overall_rank": 476,
+      "position_rank": 218
     },
     "11113": {
       "player_id": "11113",
@@ -4149,8 +4149,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 495,
-      "position_rank": 239
+      "overall_rank": 496,
+      "position_rank": 238
     },
     "11157": {
       "player_id": "11157",
@@ -4183,8 +4183,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2458,
-      "position_rank": 1093
+      "overall_rank": 2456,
+      "position_rank": 1092
     },
     "11186": {
       "player_id": "11186",
@@ -4200,7 +4200,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2481,
+      "overall_rank": 2479,
       "position_rank": 491
     },
     "11199": {
@@ -4229,13 +4229,13 @@
       "roster_status": "available",
       "depth_chart_position": "TE",
       "depth_chart_order": 2,
-      "injury_status": null,
-      "change_detection_key": "CLE:TE:2:healthy",
+      "injury_status": "Questionable",
+      "change_detection_key": "CLE:TE:2:Questionable",
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 261,
-      "position_rank": 103
+      "overall_rank": 404,
+      "position_rank": 187
     },
     "11237": {
       "player_id": "11237",
@@ -4268,8 +4268,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 465,
-      "position_rank": 209
+      "overall_rank": 466,
+      "position_rank": 208
     },
     "11273": {
       "player_id": "11273",
@@ -4285,7 +4285,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 11,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2617,
+      "overall_rank": 2616,
       "position_rank": 537
     },
     "11280": {
@@ -4319,7 +4319,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 1035,
+      "overall_rank": 1038,
       "position_rank": 373
     },
     "11306": {
@@ -4336,7 +4336,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1617,
+      "overall_rank": 1618,
       "position_rank": 718
     },
     "11311": {
@@ -4353,8 +4353,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1839,
-      "position_rank": 801
+      "overall_rank": 1838,
+      "position_rank": 800
     },
     "11320": {
       "player_id": "11320",
@@ -4387,8 +4387,8 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1579,
-      "position_rank": 192
+      "overall_rank": 1580,
+      "position_rank": 193
     },
     "11377": {
       "player_id": "11377",
@@ -4421,8 +4421,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 718,
-      "position_rank": 343
+      "overall_rank": 715,
+      "position_rank": 341
     },
     "11384": {
       "player_id": "11384",
@@ -4438,7 +4438,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2321,
+      "overall_rank": 2320,
       "position_rank": 448
     },
     "11421": {
@@ -4455,8 +4455,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1434,
-      "position_rank": 583
+      "overall_rank": 1436,
+      "position_rank": 584
     },
     "11433": {
       "player_id": "11433",
@@ -4472,8 +4472,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 548,
-      "position_rank": 270
+      "overall_rank": 546,
+      "position_rank": 268
     },
     "11474": {
       "player_id": "11474",
@@ -4489,8 +4489,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1374,
-      "position_rank": 523
+      "overall_rank": 1376,
+      "position_rank": 524
     },
     "11506": {
       "player_id": "11506",
@@ -4506,8 +4506,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 14,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1910,
-      "position_rank": 851
+      "overall_rank": 1909,
+      "position_rank": 850
     },
     "11520": {
       "player_id": "11520",
@@ -4523,7 +4523,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2367,
+      "overall_rank": 2366,
       "position_rank": 1064
     },
     "11558": {
@@ -4540,7 +4540,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 322,
+      "overall_rank": 321,
       "position_rank": 172
     },
     "11565": {
@@ -4557,7 +4557,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 26,
       "actionable_label": "Upside Stash",
-      "overall_rank": 400,
+      "overall_rank": 399,
       "position_rank": 181
     },
     "11566": {
@@ -4591,8 +4591,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1626,
-      "position_rank": 203
+      "overall_rank": 1627,
+      "position_rank": 204
     },
     "11571": {
       "player_id": "11571",
@@ -4608,8 +4608,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Core Starter",
-      "overall_rank": 977,
-      "position_rank": 82
+      "overall_rank": 980,
+      "position_rank": 83
     },
     "11573": {
       "player_id": "11573",
@@ -4625,8 +4625,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1197,
-      "position_rank": 109
+      "overall_rank": 1200,
+      "position_rank": 110
     },
     "11574": {
       "player_id": "11574",
@@ -4642,7 +4642,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 36,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2453,
+      "overall_rank": 2451,
       "position_rank": 489
     },
     "11575": {
@@ -4659,7 +4659,7 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2253,
+      "overall_rank": 2252,
       "position_rank": 404
     },
     "11577": {
@@ -4676,8 +4676,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1557,
-      "position_rank": 187
+      "overall_rank": 1558,
+      "position_rank": 188
     },
     "11579": {
       "player_id": "11579",
@@ -4693,7 +4693,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Core Starter",
-      "overall_rank": 669,
+      "overall_rank": 666,
       "position_rank": 21
     },
     "11582": {
@@ -4710,8 +4710,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1187,
-      "position_rank": 99
+      "overall_rank": 1190,
+      "position_rank": 100
     },
     "11593": {
       "player_id": "11593",
@@ -4728,7 +4728,7 @@
       "opportunity_score": 87,
       "actionable_label": "Core Starter",
       "overall_rank": 149,
-      "position_rank": 44
+      "position_rank": 45
     },
     "11596": {
       "player_id": "11596",
@@ -4744,8 +4744,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 74,
-      "position_rank": 18
+      "overall_rank": 75,
+      "position_rank": 19
     },
     "11597": {
       "player_id": "11597",
@@ -4762,7 +4762,7 @@
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
       "overall_rank": 148,
-      "position_rank": 43
+      "position_rank": 44
     },
     "11600": {
       "player_id": "11600",
@@ -4778,8 +4778,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 275,
-      "position_rank": 111
+      "overall_rank": 273,
+      "position_rank": 109
     },
     "11608": {
       "player_id": "11608",
@@ -4795,7 +4795,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1607,
+      "overall_rank": 1608,
       "position_rank": 709
     },
     "11616": {
@@ -4812,8 +4812,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 14,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1909,
-      "position_rank": 850
+      "overall_rank": 1908,
+      "position_rank": 849
     },
     "11617": {
       "player_id": "11617",
@@ -4830,7 +4830,7 @@
       "opportunity_score": 14,
       "actionable_label": "Upside Stash",
       "overall_rank": 1693,
-      "position_rank": 726
+      "position_rank": 725
     },
     "11633": {
       "player_id": "11633",
@@ -4846,7 +4846,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1498,
+      "overall_rank": 1499,
       "position_rank": 635
     },
     "11643": {
@@ -4863,7 +4863,7 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Core Starter",
-      "overall_rank": 753,
+      "overall_rank": 750,
       "position_rank": 37
     },
     "11644": {
@@ -4880,7 +4880,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2274,
+      "overall_rank": 2273,
       "position_rank": 413
     },
     "11648": {
@@ -4897,7 +4897,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 440,
+      "overall_rank": 441,
       "position_rank": 202
     },
     "11649": {
@@ -4914,8 +4914,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1209,
-      "position_rank": 121
+      "overall_rank": 1212,
+      "position_rank": 122
     },
     "11651": {
       "player_id": "11651",
@@ -4929,9 +4929,9 @@
       "injury_status": "PUP",
       "change_detection_key": "SF:RB:5:PUP",
       "estimated_role": "Depth-chart reserve",
-      "opportunity_score": 31,
+      "opportunity_score": 11,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2451,
+      "overall_rank": 2449,
       "position_rank": 487
     },
     "11748": {
@@ -4948,8 +4948,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1074,
-      "position_rank": 352
+      "overall_rank": 1077,
+      "position_rank": 354
     },
     "11762": {
       "player_id": "11762",
@@ -4965,8 +4965,8 @@
       "estimated_role": "Starting receiver in listed alignment",
       "opportunity_score": 84,
       "actionable_label": "Core Starter",
-      "overall_rank": 280,
-      "position_rank": 12
+      "overall_rank": 279,
+      "position_rank": 13
     },
     "11802": {
       "player_id": "11802",
@@ -4982,7 +4982,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1543,
+      "overall_rank": 1544,
       "position_rank": 680
     },
     "11806": {
@@ -4999,8 +4999,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1078,
-      "position_rank": 356
+      "overall_rank": 1081,
+      "position_rank": 358
     },
     "11820": {
       "player_id": "11820",
@@ -5016,8 +5016,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 401,
-      "position_rank": 189
+      "overall_rank": 400,
+      "position_rank": 186
     },
     "11851": {
       "player_id": "11851",
@@ -5050,7 +5050,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 14,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2236,
+      "overall_rank": 2235,
       "position_rank": 1023
     },
     "11931": {
@@ -5084,8 +5084,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 745,
-      "position_rank": 354
+      "overall_rank": 742,
+      "position_rank": 352
     },
     "11959": {
       "player_id": "11959",
@@ -5101,7 +5101,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1472,
+      "overall_rank": 1473,
       "position_rank": 609
     },
     "12045": {
@@ -5118,7 +5118,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 970,
+      "overall_rank": 973,
       "position_rank": 364
     },
     "12062": {
@@ -5135,7 +5135,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 969,
+      "overall_rank": 972,
       "position_rank": 363
     },
     "12079": {
@@ -5152,8 +5152,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 367,
-      "position_rank": 166
+      "overall_rank": 366,
+      "position_rank": 163
     },
     "12154": {
       "player_id": "12154",
@@ -5169,8 +5169,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 462,
-      "position_rank": 206
+      "overall_rank": 463,
+      "position_rank": 205
     },
     "12171": {
       "player_id": "12171",
@@ -5186,8 +5186,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 11,
       "actionable_label": "Cut Candidate",
-      "overall_rank": 2794,
-      "position_rank": 578
+      "overall_rank": 2793,
+      "position_rank": 577
     },
     "12217": {
       "player_id": "12217",
@@ -5203,8 +5203,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 467,
-      "position_rank": 211
+      "overall_rank": 468,
+      "position_rank": 210
     },
     "12267": {
       "player_id": "12267",
@@ -5220,8 +5220,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 749,
-      "position_rank": 357
+      "overall_rank": 746,
+      "position_rank": 355
     },
     "12356": {
       "player_id": "12356",
@@ -5237,7 +5237,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1710,
+      "overall_rank": 1709,
       "position_rank": 262
     },
     "12374": {
@@ -5254,8 +5254,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 640,
-      "position_rank": 275
+      "overall_rank": 637,
+      "position_rank": 273
     },
     "12389": {
       "player_id": "12389",
@@ -5271,8 +5271,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 341,
-      "position_rank": 140
+      "overall_rank": 340,
+      "position_rank": 137
     },
     "12412": {
       "player_id": "12412",
@@ -5288,7 +5288,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 1723,
+      "overall_rank": 1722,
       "position_rank": 275
     },
     "12457": {
@@ -5305,7 +5305,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 673,
+      "overall_rank": 670,
       "position_rank": 25
     },
     "12460": {
@@ -5322,8 +5322,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1070,
-      "position_rank": 348
+      "overall_rank": 1073,
+      "position_rank": 350
     },
     "12470": {
       "player_id": "12470",
@@ -5356,7 +5356,7 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Core Starter",
-      "overall_rank": 752,
+      "overall_rank": 749,
       "position_rank": 36
     },
     "12473": {
@@ -5373,8 +5373,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 80,
-      "position_rank": 22
+      "overall_rank": 81,
+      "position_rank": 23
     },
     "12475": {
       "player_id": "12475",
@@ -5391,7 +5391,7 @@
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
       "overall_rank": 876,
-      "position_rank": 243
+      "position_rank": 245
     },
     "12476": {
       "player_id": "12476",
@@ -5407,8 +5407,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 919,
-      "position_rank": 51
+      "overall_rank": 920,
+      "position_rank": 52
     },
     "12477": {
       "player_id": "12477",
@@ -5441,8 +5441,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Core Starter",
-      "overall_rank": 973,
-      "position_rank": 289
+      "overall_rank": 976,
+      "position_rank": 291
     },
     "12485": {
       "player_id": "12485",
@@ -5458,8 +5458,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1328,
-      "position_rank": 478
+      "overall_rank": 1330,
+      "position_rank": 479
     },
     "12486": {
       "player_id": "12486",
@@ -5492,7 +5492,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Core Starter",
-      "overall_rank": 543,
+      "overall_rank": 541,
       "position_rank": 19
     },
     "12494": {
@@ -5526,8 +5526,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 967,
-      "position_rank": 285
+      "overall_rank": 970,
+      "position_rank": 287
     },
     "12500": {
       "player_id": "12500",
@@ -5560,8 +5560,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1064,
-      "position_rank": 342
+      "overall_rank": 1067,
+      "position_rank": 344
     },
     "12516": {
       "player_id": "12516",
@@ -5577,8 +5577,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1207,
-      "position_rank": 119
+      "overall_rank": 1210,
+      "position_rank": 120
     },
     "12517": {
       "player_id": "12517",
@@ -5612,7 +5612,7 @@
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
       "overall_rank": 840,
-      "position_rank": 207
+      "position_rank": 209
     },
     "12535": {
       "player_id": "12535",
@@ -5628,8 +5628,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Core Starter",
-      "overall_rank": 746,
-      "position_rank": 123
+      "overall_rank": 743,
+      "position_rank": 122
     },
     "12538": {
       "player_id": "12538",
@@ -5645,7 +5645,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 78,
+      "overall_rank": 79,
       "position_rank": 55
     },
     "12541": {
@@ -5662,8 +5662,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1322,
-      "position_rank": 472
+      "overall_rank": 1325,
+      "position_rank": 474
     },
     "12542": {
       "player_id": "12542",
@@ -5679,7 +5679,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1606,
+      "overall_rank": 1607,
       "position_rank": 708
     },
     "12543": {
@@ -5696,8 +5696,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Core Starter",
-      "overall_rank": 980,
-      "position_rank": 84
+      "overall_rank": 983,
+      "position_rank": 85
     },
     "12544": {
       "player_id": "12544",
@@ -5713,8 +5713,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 36,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1615,
-      "position_rank": 200
+      "overall_rank": 1616,
+      "position_rank": 201
     },
     "12547": {
       "player_id": "12547",
@@ -5747,8 +5747,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1327,
-      "position_rank": 477
+      "overall_rank": 1329,
+      "position_rank": 478
     },
     "12658": {
       "player_id": "12658",
@@ -5764,8 +5764,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Core Starter",
-      "overall_rank": 747,
-      "position_rank": 355
+      "overall_rank": 744,
+      "position_rank": 353
     },
     "12670": {
       "player_id": "12670",
@@ -5781,7 +5781,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1612,
+      "overall_rank": 1613,
       "position_rank": 714
     },
     "12688": {
@@ -5815,7 +5815,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 26,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1062,
+      "overall_rank": 1065,
       "position_rank": 244
     },
     "12715": {
@@ -5833,7 +5833,7 @@
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
       "overall_rank": 165,
-      "position_rank": 51
+      "position_rank": 52
     },
     "12718": {
       "player_id": "12718",
@@ -5850,7 +5850,7 @@
       "opportunity_score": 84,
       "actionable_label": "Core Starter",
       "overall_rank": 168,
-      "position_rank": 5
+      "position_rank": 4
     },
     "12732": {
       "player_id": "12732",
@@ -5866,8 +5866,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 811,
-      "position_rank": 178
+      "overall_rank": 810,
+      "position_rank": 179
     },
     "12738": {
       "player_id": "12738",
@@ -5883,8 +5883,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1230,
-      "position_rank": 142
+      "overall_rank": 1233,
+      "position_rank": 143
     },
     "12746": {
       "player_id": "12746",
@@ -5901,7 +5901,7 @@
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
       "overall_rank": 847,
-      "position_rank": 214
+      "position_rank": 216
     },
     "12756": {
       "player_id": "12756",
@@ -5917,8 +5917,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1155,
-      "position_rank": 433
+      "overall_rank": 1158,
+      "position_rank": 435
     },
     "12761": {
       "player_id": "12761",
@@ -5935,7 +5935,7 @@
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
       "overall_rank": 843,
-      "position_rank": 210
+      "position_rank": 212
     },
     "12765": {
       "player_id": "12765",
@@ -5946,13 +5946,13 @@
       "roster_status": "available",
       "depth_chart_position": "TE",
       "depth_chart_order": 3,
-      "injury_status": "Questionable",
-      "change_detection_key": "BUF:TE:3:Questionable",
+      "injury_status": "Out",
+      "change_detection_key": "BUF:TE:3:Out",
       "estimated_role": "Developmental depth tight end",
-      "opportunity_score": 51,
-      "actionable_label": "Core Starter",
-      "overall_rank": 321,
-      "position_rank": 121
+      "opportunity_score": 26,
+      "actionable_label": "Upside Stash",
+      "overall_rank": 968,
+      "position_rank": 362
     },
     "12775": {
       "player_id": "12775",
@@ -5968,7 +5968,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 79,
+      "overall_rank": 80,
       "position_rank": 56
     },
     "12788": {
@@ -5986,7 +5986,7 @@
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
       "overall_rank": 905,
-      "position_rank": 272
+      "position_rank": 274
     },
     "12792": {
       "player_id": "12792",
@@ -6019,8 +6019,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1179,
-      "position_rank": 91
+      "overall_rank": 1182,
+      "position_rank": 92
     },
     "12803": {
       "player_id": "12803",
@@ -6036,8 +6036,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1137,
-      "position_rank": 415
+      "overall_rank": 1140,
+      "position_rank": 417
     },
     "12817": {
       "player_id": "12817",
@@ -6054,7 +6054,7 @@
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
       "overall_rank": 164,
-      "position_rank": 50
+      "position_rank": 51
     },
     "12829": {
       "player_id": "12829",
@@ -6070,8 +6070,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1083,
-      "position_rank": 361
+      "overall_rank": 1086,
+      "position_rank": 363
     },
     "12848": {
       "player_id": "12848",
@@ -6087,8 +6087,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1125,
-      "position_rank": 403
+      "overall_rank": 1128,
+      "position_rank": 405
     },
     "12851": {
       "player_id": "12851",
@@ -6121,8 +6121,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1161,
-      "position_rank": 439
+      "overall_rank": 1164,
+      "position_rank": 441
     },
     "12863": {
       "player_id": "12863",
@@ -6138,8 +6138,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1781,
-      "position_rank": 744
+      "overall_rank": 1780,
+      "position_rank": 743
     },
     "12865": {
       "player_id": "12865",
@@ -6155,8 +6155,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1067,
-      "position_rank": 345
+      "overall_rank": 1070,
+      "position_rank": 347
     },
     "12883": {
       "player_id": "12883",
@@ -6172,8 +6172,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 460,
-      "position_rank": 204
+      "overall_rank": 461,
+      "position_rank": 203
     },
     "12884": {
       "player_id": "12884",
@@ -6189,8 +6189,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 622,
-      "position_rank": 104
+      "overall_rank": 619,
+      "position_rank": 103
     },
     "12888": {
       "player_id": "12888",
@@ -6206,8 +6206,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1088,
-      "position_rank": 366
+      "overall_rank": 1091,
+      "position_rank": 368
     },
     "12889": {
       "player_id": "12889",
@@ -6223,8 +6223,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 788,
-      "position_rank": 155
+      "overall_rank": 787,
+      "position_rank": 156
     },
     "12897": {
       "player_id": "12897",
@@ -6240,8 +6240,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 1226,
-      "position_rank": 138
+      "overall_rank": 1229,
+      "position_rank": 139
     },
     "12901": {
       "player_id": "12901",
@@ -6257,8 +6257,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 464,
-      "position_rank": 208
+      "overall_rank": 465,
+      "position_rank": 207
     },
     "12907": {
       "player_id": "12907",
@@ -6274,8 +6274,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1148,
-      "position_rank": 426
+      "overall_rank": 1151,
+      "position_rank": 428
     },
     "12908": {
       "player_id": "12908",
@@ -6291,8 +6291,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1079,
-      "position_rank": 357
+      "overall_rank": 1082,
+      "position_rank": 359
     },
     "12909": {
       "player_id": "12909",
@@ -6308,7 +6308,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1489,
+      "overall_rank": 1490,
       "position_rank": 626
     },
     "12925": {
@@ -6325,8 +6325,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 590,
-      "position_rank": 78
+      "overall_rank": 587,
+      "position_rank": 77
     },
     "12928": {
       "player_id": "12928",
@@ -6342,8 +6342,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Core Starter",
-      "overall_rank": 909,
-      "position_rank": 41
+      "overall_rank": 910,
+      "position_rank": 42
     },
     "12933": {
       "player_id": "12933",
@@ -6359,8 +6359,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 641,
-      "position_rank": 276
+      "overall_rank": 638,
+      "position_rank": 274
     },
     "12938": {
       "player_id": "12938",
@@ -6377,7 +6377,7 @@
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
       "overall_rank": 138,
-      "position_rank": 33
+      "position_rank": 34
     },
     "12939": {
       "player_id": "12939",
@@ -6393,8 +6393,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 36,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1555,
-      "position_rank": 185
+      "overall_rank": 1556,
+      "position_rank": 186
     },
     "12946": {
       "player_id": "12946",
@@ -6410,8 +6410,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1101,
-      "position_rank": 379
+      "overall_rank": 1104,
+      "position_rank": 381
     },
     "12969": {
       "player_id": "12969",
@@ -6427,8 +6427,8 @@
       "estimated_role": "Secondary handcuff or specialist running back",
       "opportunity_score": 54,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1623,
-      "position_rank": 201
+      "overall_rank": 1624,
+      "position_rank": 202
     },
     "12971": {
       "player_id": "12971",
@@ -6444,7 +6444,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1611,
+      "overall_rank": 1612,
       "position_rank": 713
     },
     "12975": {
@@ -6461,8 +6461,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 348,
-      "position_rank": 147
+      "overall_rank": 347,
+      "position_rank": 144
     },
     "12984": {
       "player_id": "12984",
@@ -6512,8 +6512,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1321,
-      "position_rank": 471
+      "overall_rank": 1324,
+      "position_rank": 473
     },
     "13013": {
       "player_id": "13013",
@@ -6529,8 +6529,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 76,
-      "position_rank": 20
+      "overall_rank": 77,
+      "position_rank": 21
     },
     "13032": {
       "player_id": "13032",
@@ -6563,8 +6563,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1171,
-      "position_rank": 448
+      "overall_rank": 1174,
+      "position_rank": 450
     },
     "13042": {
       "player_id": "13042",
@@ -6580,8 +6580,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1173,
-      "position_rank": 450
+      "overall_rank": 1176,
+      "position_rank": 452
     },
     "13074": {
       "player_id": "13074",
@@ -6597,8 +6597,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1106,
-      "position_rank": 384
+      "overall_rank": 1109,
+      "position_rank": 386
     },
     "13075": {
       "player_id": "13075",
@@ -6614,8 +6614,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Core Starter",
-      "overall_rank": 971,
-      "position_rank": 287
+      "overall_rank": 974,
+      "position_rank": 289
     },
     "13079": {
       "player_id": "13079",
@@ -6631,8 +6631,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1326,
-      "position_rank": 476
+      "overall_rank": 1328,
+      "position_rank": 477
     },
     "13101": {
       "player_id": "13101",
@@ -6641,15 +6641,15 @@
       "team": "BAL",
       "roster_id": null,
       "roster_status": "available",
-      "depth_chart_position": "LWR",
-      "depth_chart_order": 4,
+      "depth_chart_position": null,
+      "depth_chart_order": null,
       "injury_status": null,
-      "change_detection_key": "BAL:LWR:4:healthy",
+      "change_detection_key": "BAL:WR:NA:healthy",
       "estimated_role": "Depth-chart reserve",
-      "opportunity_score": 30,
-      "actionable_label": "Upside Stash",
-      "overall_rank": 1323,
-      "position_rank": 473
+      "opportunity_score": 10,
+      "actionable_label": "Core Starter",
+      "overall_rank": 815,
+      "position_rank": 184
     },
     "13110": {
       "player_id": "13110",
@@ -6683,7 +6683,7 @@
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
       "overall_rank": 166,
-      "position_rank": 52
+      "position_rank": 53
     },
     "13121": {
       "player_id": "13121",
@@ -6699,8 +6699,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Core Starter",
-      "overall_rank": 75,
-      "position_rank": 19
+      "overall_rank": 76,
+      "position_rank": 20
     },
     "13122": {
       "player_id": "13122",
@@ -6716,8 +6716,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 276,
-      "position_rank": 112
+      "overall_rank": 274,
+      "position_rank": 110
     },
     "13151": {
       "player_id": "13151",
@@ -6733,8 +6733,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Core Starter",
-      "overall_rank": 277,
-      "position_rank": 113
+      "overall_rank": 275,
+      "position_rank": 111
     },
     "13179": {
       "player_id": "13179",
@@ -6750,8 +6750,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 585,
-      "position_rank": 74
+      "overall_rank": 582,
+      "position_rank": 73
     },
     "13199": {
       "player_id": "13199",
@@ -6767,8 +6767,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1144,
-      "position_rank": 422
+      "overall_rank": 1147,
+      "position_rank": 424
     },
     "13200": {
       "player_id": "13200",
@@ -6784,7 +6784,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1613,
+      "overall_rank": 1614,
       "position_rank": 715
     },
     "13208": {
@@ -6801,8 +6801,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Core Starter",
-      "overall_rank": 1135,
-      "position_rank": 413
+      "overall_rank": 1138,
+      "position_rank": 415
     },
     "13210": {
       "player_id": "13210",
@@ -6835,8 +6835,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Core Starter",
-      "overall_rank": 468,
-      "position_rank": 212
+      "overall_rank": 469,
+      "position_rank": 211
     },
     "13268": {
       "player_id": "13268",
@@ -6852,8 +6852,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1059,
-      "position_rank": 339
+      "overall_rank": 1062,
+      "position_rank": 341
     },
     "13270": {
       "player_id": "13270",
@@ -6869,8 +6869,8 @@
       "estimated_role": "Direct alignment replacement or rotational receiver",
       "opportunity_score": 68,
       "actionable_label": "Upside Stash",
-      "overall_rank": 963,
-      "position_rank": 283
+      "overall_rank": 965,
+      "position_rank": 285
     },
     "13273": {
       "player_id": "13273",
@@ -6887,7 +6887,7 @@
       "opportunity_score": 71,
       "actionable_label": "Upside Stash",
       "overall_rank": 158,
-      "position_rank": 48
+      "position_rank": 49
     },
     "13275": {
       "player_id": "13275",
@@ -6903,7 +6903,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 200,
+      "overall_rank": 199,
       "position_rank": 128
     },
     "13278": {
@@ -6921,7 +6921,7 @@
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
       "overall_rank": 313,
-      "position_rank": 117
+      "position_rank": 116
     },
     "13279": {
       "player_id": "13279",
@@ -6932,13 +6932,13 @@
       "roster_status": "active",
       "depth_chart_position": "RWR",
       "depth_chart_order": 1,
-      "injury_status": "Questionable",
-      "change_detection_key": "TEN:RWR:1:Questionable",
+      "injury_status": "Out",
+      "change_detection_key": "TEN:RWR:1:Out",
       "estimated_role": "Starting receiver in listed alignment",
-      "opportunity_score": 84,
+      "opportunity_score": 59,
       "actionable_label": "Upside Stash",
-      "overall_rank": 310,
-      "position_rank": 15
+      "overall_rank": 775,
+      "position_rank": 147
     },
     "13282": {
       "player_id": "13282",
@@ -6954,7 +6954,7 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 201,
+      "overall_rank": 200,
       "position_rank": 54
     },
     "13289": {
@@ -6988,8 +6988,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 777,
-      "position_rank": 359
+      "overall_rank": 776,
+      "position_rank": 357
     },
     "13295": {
       "player_id": "13295",
@@ -7022,8 +7022,8 @@
       "estimated_role": "Starting receiver in listed alignment",
       "opportunity_score": 84,
       "actionable_label": "Upside Stash",
-      "overall_rank": 317,
-      "position_rank": 16
+      "overall_rank": 316,
+      "position_rank": 17
     },
     "13299": {
       "player_id": "13299",
@@ -7039,8 +7039,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Upside Stash",
-      "overall_rank": 399,
-      "position_rank": 188
+      "overall_rank": 398,
+      "position_rank": 185
     },
     "13307": {
       "player_id": "13307",
@@ -7056,8 +7056,8 @@
       "estimated_role": "Direct tight-end replacement or rotational tight end",
       "opportunity_score": 71,
       "actionable_label": "Upside Stash",
-      "overall_rank": 437,
-      "position_rank": 195
+      "overall_rank": 438,
+      "position_rank": 194
     },
     "13308": {
       "player_id": "13308",
@@ -7074,7 +7074,7 @@
       "opportunity_score": 71,
       "actionable_label": "Upside Stash",
       "overall_rank": 156,
-      "position_rank": 46
+      "position_rank": 47
     },
     "13312": {
       "player_id": "13312",
@@ -7090,8 +7090,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 270,
-      "position_rank": 108
+      "overall_rank": 269,
+      "position_rank": 107
     },
     "13313": {
       "player_id": "13313",
@@ -7124,7 +7124,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 266,
+      "overall_rank": 265,
       "position_rank": 142
     },
     "13315": {
@@ -7141,7 +7141,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 11,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2448,
+      "overall_rank": 2446,
       "position_rank": 484
     },
     "13316": {
@@ -7158,7 +7158,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1590,
+      "overall_rank": 1591,
       "position_rank": 699
     },
     "13318": {
@@ -7175,8 +7175,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 961,
-      "position_rank": 281
+      "overall_rank": 963,
+      "position_rank": 283
     },
     "13322": {
       "player_id": "13322",
@@ -7187,13 +7187,13 @@
       "roster_status": "available",
       "depth_chart_position": "TE",
       "depth_chart_order": 2,
-      "injury_status": "Questionable",
-      "change_detection_key": "CHI:TE:2:Questionable",
+      "injury_status": "Out",
+      "change_detection_key": "CHI:TE:2:Out",
       "estimated_role": "Direct tight-end replacement or rotational tight end",
-      "opportunity_score": 71,
+      "opportunity_score": 46,
       "actionable_label": "Upside Stash",
-      "overall_rank": 315,
-      "position_rank": 119
+      "overall_rank": 956,
+      "position_rank": 360
     },
     "13324": {
       "player_id": "13324",
@@ -7209,8 +7209,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 438,
-      "position_rank": 196
+      "overall_rank": 439,
+      "position_rank": 195
     },
     "13325": {
       "player_id": "13325",
@@ -7226,8 +7226,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1281,
-      "position_rank": 461
+      "overall_rank": 1284,
+      "position_rank": 463
     },
     "13329": {
       "player_id": "13329",
@@ -7261,7 +7261,7 @@
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
       "overall_rank": 1687,
-      "position_rank": 723
+      "position_rank": 722
     },
     "13335": {
       "player_id": "13335",
@@ -7294,8 +7294,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1275,
-      "position_rank": 456
+      "overall_rank": 1278,
+      "position_rank": 458
     },
     "13337": {
       "player_id": "13337",
@@ -7311,7 +7311,7 @@
       "estimated_role": "Primary handcuff or committee running back",
       "opportunity_score": 74,
       "actionable_label": "Upside Stash",
-      "overall_rank": 779,
+      "overall_rank": 778,
       "position_rank": 38
     },
     "13338": {
@@ -7328,8 +7328,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1061,
-      "position_rank": 341
+      "overall_rank": 1064,
+      "position_rank": 343
     },
     "13339": {
       "player_id": "13339",
@@ -7345,7 +7345,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1757,
+      "overall_rank": 1756,
       "position_rank": 288
     },
     "13343": {
@@ -7362,8 +7362,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1292,
-      "position_rank": 468
+      "overall_rank": 1295,
+      "position_rank": 470
     },
     "13348": {
       "player_id": "13348",
@@ -7379,7 +7379,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1761,
+      "overall_rank": 1760,
       "position_rank": 292
     },
     "13350": {
@@ -7396,7 +7396,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 17,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1057,
+      "overall_rank": 1060,
       "position_rank": 243
     },
     "13357": {
@@ -7413,7 +7413,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1309,
+      "overall_rank": 1312,
       "position_rank": 407
     },
     "13400": {
@@ -7423,15 +7423,15 @@
       "team": "TEN",
       "roster_id": null,
       "roster_status": "available",
-      "depth_chart_position": null,
-      "depth_chart_order": null,
+      "depth_chart_position": "TE",
+      "depth_chart_order": 4,
       "injury_status": null,
-      "change_detection_key": "TEN:TE:NA:healthy",
+      "change_detection_key": "TEN:TE:4:healthy",
       "estimated_role": "Depth-chart reserve",
-      "opportunity_score": 13,
+      "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 271,
-      "position_rank": 109
+      "overall_rank": 436,
+      "position_rank": 192
     },
     "13401": {
       "player_id": "13401",
@@ -7447,7 +7447,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 17,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1459,
+      "overall_rank": 1460,
       "position_rank": 416
     },
     "13408": {
@@ -7464,7 +7464,7 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 204,
+      "overall_rank": 203,
       "position_rank": 55
     },
     "13413": {
@@ -7481,8 +7481,8 @@
       "estimated_role": "Developmental depth receiver",
       "opportunity_score": 48,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1058,
-      "position_rank": 338
+      "overall_rank": 1061,
+      "position_rank": 340
     },
     "13414": {
       "player_id": "13414",
@@ -7492,14 +7492,14 @@
       "roster_id": 2,
       "roster_status": "active",
       "depth_chart_position": "RB",
-      "depth_chart_order": 2,
+      "depth_chart_order": 1,
       "injury_status": null,
-      "change_detection_key": "SF:RB:2:healthy",
-      "estimated_role": "Primary handcuff or committee running back",
-      "opportunity_score": 94,
-      "actionable_label": "Upside Stash",
-      "overall_rank": 1694,
-      "position_rank": 248
+      "change_detection_key": "SF:RB:1:healthy",
+      "estimated_role": "Lead or primary committee running back",
+      "opportunity_score": 90,
+      "actionable_label": "Core Starter",
+      "overall_rank": 908,
+      "position_rank": 40
     },
     "13415": {
       "player_id": "13415",
@@ -7515,7 +7515,7 @@
       "estimated_role": "Developmental or emergency quarterback",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 309,
+      "overall_rank": 310,
       "position_rank": 169
     },
     "13416": {
@@ -7532,7 +7532,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1774,
+      "overall_rank": 1773,
       "position_rank": 305
     },
     "13418": {
@@ -7549,7 +7549,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 36,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2252,
+      "overall_rank": 2251,
       "position_rank": 403
     },
     "13419": {
@@ -7567,7 +7567,7 @@
       "opportunity_score": 54,
       "actionable_label": "Upside Stash",
       "overall_rank": 1692,
-      "position_rank": 247
+      "position_rank": 248
     },
     "13423": {
       "player_id": "13423",
@@ -7600,7 +7600,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 558,
+      "overall_rank": 556,
       "position_rank": 212
     },
     "13430": {
@@ -7617,8 +7617,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 272,
-      "position_rank": 110
+      "overall_rank": 270,
+      "position_rank": 108
     },
     "13431": {
       "player_id": "13431",
@@ -7634,8 +7634,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 527,
-      "position_rank": 262
+      "overall_rank": 525,
+      "position_rank": 260
     },
     "13432": {
       "player_id": "13432",
@@ -7651,8 +7651,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 525,
-      "position_rank": 261
+      "overall_rank": 523,
+      "position_rank": 259
     },
     "13433": {
       "player_id": "13433",
@@ -7686,7 +7686,7 @@
       "opportunity_score": 71,
       "actionable_label": "Upside Stash",
       "overall_rank": 159,
-      "position_rank": 49
+      "position_rank": 50
     },
     "13436": {
       "player_id": "13436",
@@ -7702,7 +7702,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1768,
+      "overall_rank": 1767,
       "position_rank": 299
     },
     "13438": {
@@ -7719,7 +7719,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 20,
       "actionable_label": "Upside Stash",
-      "overall_rank": 2263,
+      "overall_rank": 2262,
       "position_rank": 410
     },
     "13477": {
@@ -7736,8 +7736,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1906,
-      "position_rank": 847
+      "overall_rank": 1905,
+      "position_rank": 846
     },
     "13491": {
       "player_id": "13491",
@@ -7787,8 +7787,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1284,
-      "position_rank": 462
+      "overall_rank": 1287,
+      "position_rank": 464
     },
     "13554": {
       "player_id": "13554",
@@ -7805,7 +7805,7 @@
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
       "overall_rank": 1686,
-      "position_rank": 722
+      "position_rank": 721
     },
     "13557": {
       "player_id": "13557",
@@ -7821,7 +7821,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 390,
+      "overall_rank": 389,
       "position_rank": 175
     },
     "13577": {
@@ -7838,7 +7838,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 33,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1461,
+      "overall_rank": 1462,
       "position_rank": 417
     },
     "13580": {
@@ -7856,7 +7856,7 @@
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
       "overall_rank": 311,
-      "position_rank": 116
+      "position_rank": 115
     },
     "13582": {
       "player_id": "13582",
@@ -7872,7 +7872,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1583,
+      "overall_rank": 1584,
       "position_rank": 692
     },
     "13600": {
@@ -7889,8 +7889,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1747,
-      "position_rank": 742
+      "overall_rank": 1746,
+      "position_rank": 741
     },
     "13602": {
       "player_id": "13602",
@@ -7923,7 +7923,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 36,
       "actionable_label": "Waiver Watch",
-      "overall_rank": 2251,
+      "overall_rank": 2250,
       "position_rank": 402
     },
     "13621": {
@@ -7957,8 +7957,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 396,
-      "position_rank": 185
+      "overall_rank": 395,
+      "position_rank": 182
     },
     "13645": {
       "player_id": "13645",
@@ -7974,7 +7974,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1594,
+      "overall_rank": 1595,
       "position_rank": 703
     },
     "13658": {
@@ -7991,7 +7991,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1584,
+      "overall_rank": 1585,
       "position_rank": 693
     },
     "13662": {
@@ -8008,8 +8008,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1293,
-      "position_rank": 469
+      "overall_rank": 1296,
+      "position_rank": 471
     },
     "13663": {
       "player_id": "13663",
@@ -8025,8 +8025,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 962,
-      "position_rank": 282
+      "overall_rank": 964,
+      "position_rank": 284
     },
     "13696": {
       "player_id": "13696",
@@ -8042,8 +8042,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1742,
-      "position_rank": 737
+      "overall_rank": 1741,
+      "position_rank": 736
     },
     "13705": {
       "player_id": "13705",
@@ -8059,8 +8059,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 531,
-      "position_rank": 264
+      "overall_rank": 529,
+      "position_rank": 262
     },
     "13712": {
       "player_id": "13712",
@@ -8076,8 +8076,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 436,
-      "position_rank": 194
+      "overall_rank": 437,
+      "position_rank": 193
     },
     "13743": {
       "player_id": "13743",
@@ -8093,7 +8093,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1592,
+      "overall_rank": 1593,
       "position_rank": 701
     },
     "13744": {
@@ -8110,8 +8110,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1740,
-      "position_rank": 735
+      "overall_rank": 1739,
+      "position_rank": 734
     },
     "13760": {
       "player_id": "13760",
@@ -8128,7 +8128,7 @@
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
       "overall_rank": 1688,
-      "position_rank": 724
+      "position_rank": 723
     },
     "13770": {
       "player_id": "13770",
@@ -8144,8 +8144,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 30,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1907,
-      "position_rank": 848
+      "overall_rank": 1906,
+      "position_rank": 847
     },
     "13779": {
       "player_id": "13779",
@@ -8161,8 +8161,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1600,
-      "position_rank": 195
+      "overall_rank": 1601,
+      "position_rank": 196
     },
     "13825": {
       "player_id": "13825",
@@ -8195,8 +8195,8 @@
       "estimated_role": "Developmental depth tight end",
       "opportunity_score": 51,
       "actionable_label": "Upside Stash",
-      "overall_rank": 316,
-      "position_rank": 120
+      "overall_rank": 315,
+      "position_rank": 118
     },
     "13830": {
       "player_id": "13830",
@@ -8229,8 +8229,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1286,
-      "position_rank": 464
+      "overall_rank": 1289,
+      "position_rank": 466
     },
     "13861": {
       "player_id": "13861",
@@ -8246,7 +8246,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1587,
+      "overall_rank": 1588,
       "position_rank": 696
     },
     "13870": {
@@ -8263,8 +8263,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 964,
-      "position_rank": 362
+      "overall_rank": 966,
+      "position_rank": 361
     },
     "13879": {
       "player_id": "13879",
@@ -8280,8 +8280,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 522,
-      "position_rank": 260
+      "overall_rank": 520,
+      "position_rank": 258
     },
     "13898": {
       "player_id": "13898",
@@ -8297,7 +8297,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1586,
+      "overall_rank": 1587,
       "position_rank": 695
     },
     "13904": {
@@ -8314,7 +8314,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1591,
+      "overall_rank": 1592,
       "position_rank": 700
     },
     "13905": {
@@ -8331,8 +8331,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1287,
-      "position_rank": 465
+      "overall_rank": 1290,
+      "position_rank": 467
     },
     "13913": {
       "player_id": "13913",
@@ -8348,8 +8348,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 528,
-      "position_rank": 263
+      "overall_rank": 526,
+      "position_rank": 261
     },
     "13923": {
       "player_id": "13923",
@@ -8365,8 +8365,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1604,
-      "position_rank": 199
+      "overall_rank": 1605,
+      "position_rank": 200
     },
     "13949": {
       "player_id": "13949",
@@ -8382,8 +8382,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1601,
-      "position_rank": 196
+      "overall_rank": 1602,
+      "position_rank": 197
     },
     "13957": {
       "player_id": "13957",
@@ -8399,8 +8399,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 13,
       "actionable_label": "Upside Stash",
-      "overall_rank": 398,
-      "position_rank": 187
+      "overall_rank": 397,
+      "position_rank": 184
     },
     "13962": {
       "player_id": "13962",
@@ -8416,8 +8416,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 955,
-      "position_rank": 275
+      "overall_rank": 957,
+      "position_rank": 277
     },
     "13963": {
       "player_id": "13963",
@@ -8450,8 +8450,8 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1744,
-      "position_rank": 739
+      "overall_rank": 1743,
+      "position_rank": 738
     },
     "14020": {
       "player_id": "14020",
@@ -8467,7 +8467,7 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 10,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1588,
+      "overall_rank": 1589,
       "position_rank": 697
     },
     "14026": {
@@ -8501,18 +8501,18 @@
       "estimated_role": "Depth-chart reserve",
       "opportunity_score": 16,
       "actionable_label": "Upside Stash",
-      "overall_rank": 1753,
+      "overall_rank": 1752,
       "position_rank": 284
     }
   },
   "alerts": {
-    "starter_injury_opportunity:13414": {
-      "key": "starter_injury_opportunity:13414",
+    "starter_injury_opportunity:7066": {
+      "key": "starter_injury_opportunity:7066",
       "alert_type": "starter_injury_opportunity",
-      "priority": "medium",
-      "player_id": "13414",
-      "player_name": "Kaelon Black",
-      "recommendation": "Reassess Purdy13Good hold and lineup value."
+      "priority": "high",
+      "player_id": "7066",
+      "player_name": "K.J. Osborn",
+      "recommendation": "Review immediately as a waiver or free-agent target."
     },
     "stale_intelligence_review:13414": {
       "key": "stale_intelligence_review:13414",
@@ -8522,28 +8522,12 @@
       "player_name": "Kaelon Black",
       "recommendation": "Refresh role reporting before relying on the prior signal."
     },
-    "live_player_injury_designation:11651": {
-      "key": "live_player_injury_designation:11651",
-      "alert_type": "live_player_injury_designation",
-      "priority": "medium",
-      "player_id": "11651",
-      "player_name": "Isaac Guerendo",
-      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
-    },
     "live_player_injury_designation:6865": {
       "key": "live_player_injury_designation:6865",
       "alert_type": "live_player_injury_designation",
       "priority": "low",
       "player_id": "6865",
       "player_name": "Colby Parkinson",
-      "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
-    },
-    "live_player_injury_designation:13279": {
-      "key": "live_player_injury_designation:13279",
-      "alert_type": "live_player_injury_designation",
-      "priority": "low",
-      "player_id": "13279",
-      "player_name": "Carnell Tate",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
     },
     "live_player_injury_designation:11579": {
@@ -8586,12 +8570,12 @@
       "player_name": "Stetson Bennett IV",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
     },
-    "live_player_injury_designation:13322": {
-      "key": "live_player_injury_designation:13322",
+    "live_player_injury_designation:11201": {
+      "key": "live_player_injury_designation:11201",
       "alert_type": "live_player_injury_designation",
       "priority": "low",
-      "player_id": "13322",
-      "player_name": "Sam Roush",
+      "player_id": "11201",
+      "player_name": "Blake Whiteheart",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
     },
     "live_player_injury_designation:13307": {
@@ -8602,14 +8586,6 @@
       "player_name": "Marlin Klein",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
     },
-    "live_player_injury_designation:5906": {
-      "key": "live_player_injury_designation:5906",
-      "alert_type": "live_player_injury_designation",
-      "priority": "low",
-      "player_id": "5906",
-      "player_name": "Dawson Knox",
-      "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
-    },
     "live_player_injury_designation:4995": {
       "key": "live_player_injury_designation:4995",
       "alert_type": "live_player_injury_designation",
@@ -8618,13 +8594,13 @@
       "player_name": "Ian Thomas",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
     },
-    "live_player_injury_designation:2216": {
-      "key": "live_player_injury_designation:2216",
+    "live_player_injury_designation:13279": {
+      "key": "live_player_injury_designation:13279",
       "alert_type": "live_player_injury_designation",
-      "priority": "low",
-      "player_id": "2216",
-      "player_name": "Mike Evans",
-      "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
+      "priority": "high",
+      "player_id": "13279",
+      "player_name": "Carnell Tate",
+      "recommendation": "Reassess lineup, IR eligibility, and the direct replacement chain."
     },
     "stale_intelligence_review:11643": {
       "key": "stale_intelligence_review:11643",
@@ -8650,22 +8626,6 @@
       "player_name": "DeeJay Dallas",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
     },
-    "live_player_injury_designation:12765": {
-      "key": "live_player_injury_designation:12765",
-      "alert_type": "live_player_injury_designation",
-      "priority": "low",
-      "player_id": "12765",
-      "player_name": "Keleki Latu",
-      "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
-    },
-    "live_player_injury_designation:4602": {
-      "key": "live_player_injury_designation:4602",
-      "alert_type": "live_player_injury_designation",
-      "priority": "low",
-      "player_id": "4602",
-      "player_name": "Robert Tonyan",
-      "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
-    },
     "live_player_injury_designation:12509": {
       "key": "live_player_injury_designation:12509",
       "alert_type": "live_player_injury_designation",
@@ -8673,6 +8633,30 @@
       "player_id": "12509",
       "player_name": "Tre' Harris",
       "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
+    },
+    "live_player_injury_designation:2216": {
+      "key": "live_player_injury_designation:2216",
+      "alert_type": "live_player_injury_designation",
+      "priority": "low",
+      "player_id": "2216",
+      "player_name": "Mike Evans",
+      "recommendation": "Monitor the current designation; no major opportunity penalty is applied yet."
+    },
+    "live_player_injury_designation:13322": {
+      "key": "live_player_injury_designation:13322",
+      "alert_type": "live_player_injury_designation",
+      "priority": "medium",
+      "player_id": "13322",
+      "player_name": "Sam Roush",
+      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
+    },
+    "live_player_injury_designation:5906": {
+      "key": "live_player_injury_designation:5906",
+      "alert_type": "live_player_injury_designation",
+      "priority": "medium",
+      "player_id": "5906",
+      "player_name": "Dawson Knox",
+      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
     },
     "live_player_injury_designation:12544": {
       "key": "live_player_injury_designation:12544",
@@ -8713,6 +8697,14 @@
       "player_id": "11565",
       "player_name": "J.J. McCarthy",
       "recommendation": "Reassess lineup, IR eligibility, and the direct replacement chain."
+    },
+    "live_player_injury_designation:12765": {
+      "key": "live_player_injury_designation:12765",
+      "alert_type": "live_player_injury_designation",
+      "priority": "medium",
+      "player_id": "12765",
+      "player_name": "Keleki Latu",
+      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
     },
     "live_player_injury_designation:12705": {
       "key": "live_player_injury_designation:12705",
@@ -8768,6 +8760,14 @@
       "priority": "medium",
       "player_id": "13315",
       "player_name": "Dean Connors",
+      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
+    },
+    "live_player_injury_designation:11651": {
+      "key": "live_player_injury_designation:11651",
+      "alert_type": "live_player_injury_designation",
+      "priority": "medium",
+      "player_id": "11651",
+      "player_name": "Isaac Guerendo",
       "recommendation": "Reassess availability and the next healthy player in the replacement chain."
     },
     "live_player_injury_designation:11273": {
@@ -8912,14 +8912,6 @@
       "priority": "medium",
       "player_id": "8206",
       "player_name": "Skylar Thompson",
-      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
-    },
-    "live_player_injury_designation:12357": {
-      "key": "live_player_injury_designation:12357",
-      "alert_type": "live_player_injury_designation",
-      "priority": "medium",
-      "player_id": "12357",
-      "player_name": "David Martin-Robinson",
       "recommendation": "Reassess availability and the next healthy player in the replacement chain."
     },
     "live_player_injury_designation:8698": {
@@ -9112,6 +9104,14 @@
       "priority": "medium",
       "player_id": "10220",
       "player_name": "Will Mallory",
+      "recommendation": "Reassess availability and the next healthy player in the replacement chain."
+    },
+    "live_player_injury_designation:12357": {
+      "key": "live_player_injury_designation:12357",
+      "alert_type": "live_player_injury_designation",
+      "priority": "medium",
+      "player_id": "12357",
+      "player_name": "David Martin-Robinson",
       "recommendation": "Reassess availability and the next healthy player in the replacement chain."
     },
     "live_player_injury_designation:12113": {
